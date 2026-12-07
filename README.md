@@ -9,7 +9,7 @@
 | 模板名称 | 文件名 | 适用场景 | 加速直链（jsDelivr） |
 | :--- | :--- | :--- | :--- |
 | **2027 丁未羊年 · 客户尊享 3D 鎏金新春礼卡** | `2027-cny-card.zip` | B 端销售 / 客户成功 / 企业高管向 VIP 客户拜年 | [点击下载](https://cdn.jsdelivr.net/gh/Pscegg/cny-templates@main/2027-cny-card.zip) |
-
+| **测测你的 2026 豆包工作人格（16型 MBTI）** | `2026-workplace-mbti.zip` | 个人年度回顾 / 全员测职场人格与黄金搭档 | [点击下载](https://cdn.jsdelivr.net/gh/Pscegg/cny-templates@main/2026-workplace-mbti.zip) |
 ---
 
 ## ✨ 模板亮点：`2027-cny-card.zip`
